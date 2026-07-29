@@ -5,6 +5,7 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
+.gh-config/
 node_modules/
 work/
 tmp/
